@@ -490,6 +490,7 @@ RUN mkdir -p "/usr/local/bin/" && \
       iputils-ping \
       jq \
       kmod \
+      less \
       lsof \
       openssh-client \
       pigz \
@@ -506,7 +507,9 @@ RUN mkdir -p "/usr/local/bin/" && \
       whois \
     && apt-get clean \
     && apt-get autoremove -y \
-    && rm -rf /var/lib/apt/lists/*
+    && rm -rf /var/lib/apt/lists/* \
+    && update-alternatives --set pager /usr/bin/less \
+    && sed -i 's/ID=.*/ID=debian/' /etc/os-release
 
 # copy tools from aggregator
 COPY --from=ovh-tools-binaries-aggregator / /
