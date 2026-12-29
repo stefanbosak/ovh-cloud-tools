@@ -561,6 +561,15 @@ RUN if getent group "${CONTAINER_GROUP_ID}" > /dev/null; then \
     echo "complete -C tofu tofu" > "/usr/share/bash-completion/completions/tofu" && \
     activate-global-python-argcomplete
 
+# install DiD (Docker in Docker)
+# - DinD via QEMU on ARM64 is not supported
+#   (ARM64 requires ARM64 kernel from host system which is not present on AMD64 host)
+RUN curl -fsSL https://test.docker.com | sh; \
+    getent group docker >/dev/null 2>&1 || groupadd --system docker; \
+    if getent group docker > /dev/null 2>&1; then \
+      usermod -aG docker "${CONTAINER_USER}"; \
+    fi
+
 # container user and group
 USER "${CONTAINER_USER}:${CONTAINER_GROUP}"
 
