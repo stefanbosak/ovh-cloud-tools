@@ -27,11 +27,11 @@
 | **OpenTofu** | [`1.13.14`](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) |
 | **OVHcloud CLI** | [`v0.17.2`](https://github.com/ovh/ovhcloud-cli/releases/tag/v0.17.2) |
 | **Sofka** | [`v0.44.1`](https://github.com/nklmilojevic/sofka/releases/tag/v0.44.1) |
-| **SwarmCLI** | [`v2.8.0-rc2`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.8.0-rc2) |
+| **SwarmCLI** | [`v2.8.0`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.8.0) |
 | **Terraform** | [`1.17.3`](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) |
 | **Terragrunt** | [`v1.3.0-rc1`](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.3.0-rc1) |
 
-> 🔄 Last updated: 2027-01-01T10:19:55+01:00 · [Build #269](https://github.com/stefanbosak/ovh-cloud-tools/actions/runs/53130327495)
+> 🔄 Last updated: 2027-01-01T12:15:34+01:00 · [Build #270](https://github.com/stefanbosak/ovh-cloud-tools/actions/runs/53143387372)
 <!-- VERSION_INFO_END -->
 
 ---
